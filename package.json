@@ -18,7 +18,7 @@
     "synth": "npm run build:website && npm run synth --workspace=@portfolio/cdk"
   },
   "devDependencies": {
-    "oxfmt": "^0.71.0",
-    "oxlint": "^1.86.0"
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0"
   }
 }
